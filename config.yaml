@@ -1,0 +1,26 @@
+# config.yaml
+official_domains:
+  - kapitalbank.az
+  - bankofbaku.az
+  - pashabank.az
+
+known_fakes:
+  - kapitalbank-login.com
+  - bankofbaku.co
+
+telegram:
+  bot_token: "123456789:ABCDEF..."
+  chat_id: "-1001234567890"
+
+scan_interval_hours: 6
+
+ml_threshold: 0.85
+
+dns_block:
+  enabled: true
+  rpz_zone: "phishguard.local"
+  rpz_file: "/etc/bind/phish.rpz"
+
+phishtank:
+  app_key: "YOUR_APP_KEY"
+  format: "json.bz2"  # Yüngül format

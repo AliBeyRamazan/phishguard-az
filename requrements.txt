@@ -1,0 +1,11 @@
+requests
+scikit-learn
+xgboost
+python-telegram-bot
+pyyaml
+whois
+dnspython
+levenshtein
+schedule
+pandas
+tldextract
